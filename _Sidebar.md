@@ -1,5 +1,5 @@
 ## Concept
-* [Ideas & Concept](https://github.com/K3A101/blok-tech/wiki/concept)
+* [Ideas & Concept](https://github.com/K3A101/blok-tech/wiki/Ideas-and-Concept)
 * [Job Stories](https://github.com/K3A101/blok-tech/wiki/story)
 * [Requirements](https://github.com/K3A101/blok-tech/wiki/requirements)
 * [Interface](https://github.com/K3A101/blok-tech/wiki/interface)
